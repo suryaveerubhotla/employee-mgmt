@@ -1,0 +1,10 @@
+/home/ubuntu/employee-mgmt/src/main/java/com/example/employeemgmt/model/LeaveRequest.java
+/home/ubuntu/employee-mgmt/src/main/java/com/example/employeemgmt/controller/AllControllers.java
+/home/ubuntu/employee-mgmt/src/main/java/com/example/employeemgmt/repository/EmployeeRepository.java
+/home/ubuntu/employee-mgmt/src/main/java/com/example/employeemgmt/model/Holiday.java
+/home/ubuntu/employee-mgmt/src/main/java/com/example/employeemgmt/App.java
+/home/ubuntu/employee-mgmt/src/main/java/com/example/employeemgmt/repository/TimeLogRepository.java
+/home/ubuntu/employee-mgmt/src/main/java/com/example/employeemgmt/repository/LeaveRequestRepository.java
+/home/ubuntu/employee-mgmt/src/main/java/com/example/employeemgmt/model/Employee.java
+/home/ubuntu/employee-mgmt/src/main/java/com/example/employeemgmt/model/TimeLog.java
+/home/ubuntu/employee-mgmt/src/main/java/com/example/employeemgmt/repository/HolidayRepository.java
